@@ -16,11 +16,6 @@ jobs:
     environment:
       name: github-pages
     steps:
-      - name: Collect Workflow Telemetry
-        uses: runforesight/workflow-telemetry-action@v2
-        with:
-          comment_on_pr: false
-
       - uses: actions/checkout@v7
 
       - run: make artifact
